@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pherospace: biosynthesis-aware enumeration and annotation of Type-I lepidopteran pheromone chemical space"
+authors:
+  - family-names: Ysquierdo
+    given-names: Jasper
+    orcid: "https://orcid.org/0009-0007-7023-299X"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/jasperysquierdo/pherospace"
+keywords:
+  - chemical ecology
+  - pheromone
+  - Lepidoptera
+  - chemical space
+  - cheminformatics
+  - Kovats retention index
